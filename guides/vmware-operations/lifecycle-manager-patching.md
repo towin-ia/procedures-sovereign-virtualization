@@ -55,7 +55,7 @@ host, STOP before touching the next one.**
 | 4 | Hosts with workstation GPUs without active agents | GPU complexity, no workload risk |
 | 5 | Hosts with multi-GPU AMD/NVIDIA without active agents | Maximum GPU complexity, no workload |
 | 6 | The vCenter host itself | Patch AFTER all managed hosts; vCenter migrating itself is risky |
-| 7 | Hosts with active security agents (LEZO/audit equivalents) | Active workload; coordinate downtime |
+| 7 | Hosts with active security agents (security audit agents) | Active workload; coordinate downtime |
 | 8 | The most critical production host | LAST. Only with explicit approval and a planned window |
 
 > **The most critical host:** schedule a nighttime or weekend window. Notify
