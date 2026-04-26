@@ -1,0 +1,171 @@
+# procedures-sovereign-virtualization · .gitignore
+# Patterns to prevent accidental commit of sensitive data
+
+# ============================================================
+# OPERATING SYSTEM ARTIFACTS
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# ============================================================
+# EDITOR / IDE FILES
+# ============================================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# ============================================================
+# CREDENTIALS AND SECRETS
+# ============================================================
+# NEVER commit these
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+*_rsa
+*_dsa
+*_ed25519
+id_rsa
+id_dsa
+id_ed25519
+known_hosts
+authorized_keys
+
+# Common credential files
+credentials
+credentials.*
+*.credentials
+secrets.yml
+secrets.yaml
+secrets.json
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Cloud / vendor credential files
+.aws/
+.azure/
+.gcp/
+service-account*.json
+*-service-account.json
+
+# OpenVPN / WireGuard configurations with embedded secrets
+*.ovpn
+client.conf
+server.conf
+wg0.conf
+
+# SSH config files (may contain hostnames + users)
+.ssh/config
+ssh_config
+sshd_config.local
+
+# ============================================================
+# BACKUP / TEMPORARY FILES
+# ============================================================
+*.backup
+*.orig
+*.rej
+*.old
+*.dump
+*.sql.gz
+backup/
+backups/
+.history/
+
+# ============================================================
+# LOGS
+# ============================================================
+*.log
+logs/
+log/
+*.log.*
+
+# ============================================================
+# OFFICE / PROPRIETARY EDITS (work in progress)
+# ============================================================
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.~lock.*
+
+# ============================================================
+# OUTPUT / BUILD DIRECTORIES
+# ============================================================
+build/
+dist/
+out/
+target/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ============================================================
+# PERSONAL NOTES (not for the repo)
+# ============================================================
+NOTES.md
+TODO.md
+PERSONAL.md
+DRAFT_*.md
+draft/
+drafts/
+private/
+internal/
+
+# ============================================================
+# OS-SPECIFIC TEMP FILES
+# ============================================================
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ============================================================
+# LARGE BINARY FILES (use Git LFS if needed)
+# ============================================================
+*.iso
+*.img
+*.vmdk
+*.vhd
+*.vhdx
+*.qcow2
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+
+# ============================================================
+# DATABASE DUMPS
+# ============================================================
+*.sqlite
+*.sqlite3
+*.db
+dump.sql
+
+# ============================================================
+# SPECIFIC TO THIS REPOSITORY
+# ============================================================
+# Source documents from which guides were sanitized — never commit these
+source-docx/
+source-original/
+internal-docs/
+TOWIN_*.docx
+*-CONFIDENCIAL*
+*-INTERNO*
